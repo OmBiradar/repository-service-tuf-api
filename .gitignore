@@ -145,3 +145,4 @@ dmypy.json
 
 # Pycharm settings folder
 .idea
+.openidea/
